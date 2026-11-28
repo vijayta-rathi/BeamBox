@@ -1,0 +1,10 @@
+portable/
+runtime/
+build/
+out/
+dist/
+target/
+*.class
+*.exe
+*.msi
+*.zip
